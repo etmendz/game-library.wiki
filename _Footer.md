@@ -1,0 +1,1 @@
+(c) Mendz, etmendz. All rights reserved.
