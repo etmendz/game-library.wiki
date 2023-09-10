@@ -5,5 +5,6 @@ The [GameLibrary](https://github.com/etmendz/game-library) provides a simple fra
 It is used by the following game console app projects:
 
 - [GameConsoleDice](https://github.com/etmendz/game-console-dice)
+- [GameConsole2048](https://github.com/etmendz/game-console-2048)
 
 Get the package from NuGet: https://www.nuget.org/packages/GameLibrary.
